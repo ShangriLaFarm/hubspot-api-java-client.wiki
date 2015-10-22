@@ -1,0 +1,1 @@
+How to add new request method/type to an already existing endpoint
