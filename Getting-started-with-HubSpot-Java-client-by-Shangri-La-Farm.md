@@ -22,7 +22,7 @@ Now you can explore with the autocomplete the client methods, like that.
 ```java
 Owners[] owners = client.owners().get().setEmail("user@my.domain").execute();
 ```
-
-Notice that at this time we aren't able to map all HubSpot API endpoint and/or payloads, for time reasons, read the rest of this wiki if you need to add endpoint and/or payloads that are missing.
+### Notice
+At this time we aren't able to map all HubSpot API endpoint and/or payloads, for time reasons, read the rest of this wiki if you need to add endpoint and/or payloads that are missing.
 
 __If you have any problem you can open a [issue](https://github.com/ShangriLaFarm/hubspot-api-java-client/issues) or simply ask [HERE](http://hubs.ly/H01jTWh0)!__
