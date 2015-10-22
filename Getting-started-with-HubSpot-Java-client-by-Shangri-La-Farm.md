@@ -23,4 +23,4 @@ Now you can explore with the autocomplete the client methods, like that.
 Owners[] owners = client.owners().get().setEmail("user@my.domain").execute();
 ```
 
-If you have any problem you can open a [issue](https://github.com/ShangriLaFarm/hubspot-api-java-client/issues) or simply ask [HERE](http://hubs.ly/H01jTWh0)!
+__If you have any problem you can open a [issue](https://github.com/ShangriLaFarm/hubspot-api-java-client/issues) or simply ask [HERE](http://hubs.ly/H01jTWh0)!__
