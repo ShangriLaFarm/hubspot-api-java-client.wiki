@@ -7,6 +7,6 @@ private Long eventDate = 1425760557000l;
 ```
 plus getter and setter!
 
-Then fork this repos, commit patch and open a [pull request](https://help.github.com/articles/using-pull-requests/)!
+If you change anything, fork this repo, commit a patch and open a __[pull request](https://help.github.com/articles/using-pull-requests/)__!
 
 __If you have any problem you can open a [issue](https://github.com/ShangriLaFarm/hubspot-api-java-client/issues) or simply ask [HERE](http://hubs.ly/H01jTWh0)!__
